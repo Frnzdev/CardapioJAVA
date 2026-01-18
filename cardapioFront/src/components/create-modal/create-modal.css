@@ -1,0 +1,91 @@
+/* Container que ocupa a tela toda e escurece o fundo */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Fundo escuro semi-transparente */
+  backdrop-filter: blur(8px); /* O efeito de desfoque no fundo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999; /* Garante que fique por cima de tudo */
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* O corpo do modal */
+
+  background: white;
+  padding: 32px;
+  width: 800px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.modal-body h2 {
+  color: #333;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Container dos inputs e labels */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-container label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+.input-container input:focus {
+  border-color: #0275d8;
+  box-shadow: 0 0 0 4px rgba(2, 117, 216, 0.1);
+}
+
+
+/* Botão secundário */
+.btn-secundary {
+  background: #0275d8;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.2s;
+}
+.btn-secundary:hover {
+  background: #0256a3;
+}
+
+
+
+/* Animação de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

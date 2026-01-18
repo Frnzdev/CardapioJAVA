@@ -1,0 +1,7 @@
+/* Edit Modal - aproveita o visual do create-modal, mas pode ser customizado se necessário */
+@import "../create-modal/create-modal.css";
+
+/* Exemplo de customização extra para o modal de edição */
+.modal-body h2 {
+  color: #0275d8;
+}

@@ -1,0 +1,34 @@
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 0;
+  background-color: white; /* Adicionei para garantir que o fundo seja sólido */
+}
+
+.card img {
+  border-radius: 8px 8px 0 0;
+  width: 100%; /* Usei 100% para ocupar toda a largura do card */
+  height: 200px;
+  object-fit: cover; /* Para a imagem não ficar esticada */
+}
+
+/* Adicionando estilos para os textos que você tem no componente */
+.card h2 {
+  font-size: 1.5rem;
+  margin: 12px 0;
+  color: #333;
+}
+
+.card p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2ecc71;
+  margin-bottom: 16px;
+}
+
